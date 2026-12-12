@@ -42,7 +42,8 @@ later i asked: “good proceed with next requirments and show me the before and 
 
 ## How AI was used
 
-Codex helped find and set up the Blog CMS project and used five skills to review security performance database queries architecture and testing
+i used it to understand the assignment and explain it to me and solve it step by step
+i asked Codex to help me find and set up the Blog CMS project and used five skills to review security performance database queries architecture and testing
 
 the first audit found unsafe HTML in posts a newsletter error and a query that included drafts. it also found a missing author avatar and two places that loaded extra post data
 

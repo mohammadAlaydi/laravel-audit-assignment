@@ -26,7 +26,7 @@ class Category extends Model
     // I use this function to get Active Posts in the current category
     public function publishedPosts()
     {
-        return $this->posts()->with(['user:id,name', 'category'])->published();
+        return $this->posts()->with(['user:id,name,avatar', 'category'])->published();
     }
 
     public function parent()

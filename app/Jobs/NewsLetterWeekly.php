@@ -32,16 +32,20 @@ class NewsLetterWeekly implements ShouldQueue
     public function handle(): void
     {
         // get Posts created within 7 Days
-        $posts = Post::where('created_at', '>=', Carbon::now()->subDays(7))->latest()->limit(10)->get();
+        $posts = Post::published()->where('created_at', '>=', Carbon::now()->subDays(7))->latest()->limit(10)->get();
 
         // users emails
         $subscribed_users = User::select('email')->where('news_letter', true)->pluck('email');
 
         // get website email and name
-        $website_details = Setting::select('contact_mail', 'site_name')->where('id', 1)->first();
+        $website_details = Setting::select('contact_email', 'site_name')->where('id', 1)->first();
 
         foreach ($subscribed_users as $email) {
-            Mail::to($email)->send(new NewsLetter($website_details->site_name, $website_details->contact_mail, $posts));
+            Mail::to($email)->send(new NewsLetter(
+                $website_details?->site_name ?: config('mail.from.name'),
+                $website_details?->contact_email ?: config('mail.from.address'),
+                $posts
+            ));
         }
 
     }

@@ -2,6 +2,10 @@
 
 A Laravel-based content management system for publishing posts, organizing content, moderating comments, and managing a role-based editorial workflow.
 
+## Assignment audit
+
+The local audit for Web Programming 3 is documented in [initial findings](audit/initial-findings.md), [results after changes](audit/after-findings.md), and [AI usage](AI-Usage.md). The audit records the original project and the checks and limitations of the local review.
+
 [Watch the project demo](https://youtu.be/HUvpQ2WR9rg) · [View screenshots](#screenshots)
 
 > The video was recorded on January 16, 2023. The codebase has evolved since then.

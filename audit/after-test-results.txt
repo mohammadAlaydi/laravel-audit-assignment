@@ -1,0 +1,95 @@
+
+   PASS  Tests\Unit\ExampleTest
+  ✓ that true is true                                                                                            0.01s  
+
+   PASS  Tests\Unit\PostModelTest
+  ✓ created at remains a date and human value is separate                                                        0.47s  
+  ✓ category published posts relation only returns published posts                                               0.03s  
+
+   PASS  Tests\Feature\Admin\PostManagementTest
+  ✓ writer can create post with validated tags and public image                                                  0.13s  
+  ✓ updating without tags clears tags and replacing image removes old file                                       0.05s  
+  ✓ deleting post removes its public image                                                                       0.05s  
+  ✓ rejects duplicate or unknown tag ids                                                                         0.04s  
+
+   PASS  Tests\Feature\AuditRegressionTest
+  ✓ post page and api remove unsafe html but keep formatting                                                     0.11s  
+  ✓ newsletter uses the configured email and excludes drafts                                                     0.03s  
+  ✓ author avatar is shown on home and category pages                                                            0.05s  
+  ✓ category api does not fetch unused posts                                                                     0.02s  
+  ✓ tag list counts posts without loading the post models                                                        0.03s  
+
+   PASS  Tests\Feature\Auth\AuthenticationTest
+  ✓ login screen can be rendered                                                                                 0.03s  
+  ✓ users can authenticate using the login screen                                                                0.08s  
+  ✓ users can not authenticate with invalid password                                                             0.24s  
+
+   PASS  Tests\Feature\Auth\EmailVerificationTest
+  ✓ email verification screen can be rendered                                                                    0.05s  
+  ✓ email can be verified                                                                                        0.03s  
+  ✓ email is not verified with invalid hash                                                                      0.04s  
+
+   PASS  Tests\Feature\Auth\PasswordConfirmationTest
+  ✓ confirm password screen can be rendered                                                                      0.03s  
+  ✓ password can be confirmed                                                                                    0.08s  
+  ✓ password is not confirmed with invalid password                                                              0.25s  
+
+   PASS  Tests\Feature\Auth\PasswordResetTest
+  ✓ reset password link screen can be rendered                                                                   0.03s  
+  ✓ reset password link can be requested                                                                         0.23s  
+  ✓ reset password screen can be rendered                                                                        0.24s  
+  ✓ password can be reset with valid token                                                                       0.25s  
+
+   PASS  Tests\Feature\Auth\PasswordUpdateTest
+  ✓ password can be updated                                                                                      0.07s  
+  ✓ correct password must be provided to update password                                                         0.07s  
+
+   PASS  Tests\Feature\Auth\RegistrationTest
+  ✓ registration screen can be rendered                                                                          0.03s  
+  ✓ new users can register                                                                                       0.03s  
+
+   PASS  Tests\Feature\Front\CategoryControllerTest
+  ✓ it returns published posts in homepage                                                                       0.04s  
+  ✓ it paginates posts correctly                                                                                 0.04s  
+
+   PASS  Tests\Feature\Front\CommentControllerTest
+  ✓ authenticated user can add comment to post                                                                   0.03s  
+  ✓ guest cannot add comment to post                                                                             0.03s  
+  ✓ comment is polymorphically linked to post                                                                    0.03s  
+
+   PASS  Tests\Feature\Front\HomeControllerTest
+  ✓ it returns published posts in homepage                                                                       0.04s  
+  ✓ it paginates posts correctly                                                                                 0.04s  
+
+   PASS  Tests\Feature\Front\PageControllerTest
+  ✓ it returns page by slug                                                                                      0.03s  
+  ✓ it returns 404 if page not found                                                                             0.03s  
+
+   PASS  Tests\Feature\Front\PostControllerTest
+  ✓ it returns post by slug                                                                                      0.04s  
+  ✓ it increments post views on first visit                                                                      0.03s  
+  ✓ it does not increment views if cookie exists                                                                 0.04s  
+  ✓ it increments views again after cookie is removed                                                            0.04s  
+  ✓ it returns 404 if post not found                                                                             0.03s  
+
+   PASS  Tests\Feature\Front\TagControllerTest
+  ✓ it returns published posts for given tag                                                                     0.05s  
+  ✓ it returns 404 if tag not found                                                                              0.03s  
+  ✓ it paginates posts for tag correctly                                                                         0.05s  
+
+   PASS  Tests\Feature\ProfileTest
+  ✓ profile page is displayed                                                                                    0.05s  
+  ✓ profile information can be updated                                                                           0.03s  
+  ✓ email verification status is unchanged when the email address is unchanged                                   0.02s  
+  ✓ user can delete their account                                                                                0.07s  
+  ✓ correct password must be provided to delete account                                                          0.08s  
+
+   PASS  Tests\Feature\SecurityRegressionTest
+  ✓ artisan commands are not exposed over http                                                                   0.03s  
+  ✓ user cannot delete another users comment                                                                     0.03s  
+  ✓ user can delete their own comment                                                                            0.03s  
+  ✓ authenticated user cannot comment on a draft                                                                 0.03s  
+
+  Tests:    55 passed (168 assertions)
+  Duration: 4.16s
+

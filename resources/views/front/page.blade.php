@@ -9,7 +9,7 @@
                 <!-- Article Image -->
                 <div class="bg-white flex flex-col justify-start p-6 w-">
                     <div class="text-3xl font-bold pb-4 text-center">{{ $page->name }}</div>
-                    {!! $page->content !!}
+                    {!! app(\App\Support\SafeHtml::class)->sanitize($page->content) !!}
                 </div>
             </article>
 

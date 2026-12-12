@@ -1,0 +1,5 @@
+xss_status=200 raw_script_in_response=no
+newsletter_job=completed messages=14 messages_containing_draft=0
+avatar_in_home_query=audit/avatar-test.png
+category_api_queries=1
+tag_list_tags=10 tags_with_posts_hydrated=0 count_for_test_tag=2

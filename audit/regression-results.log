@@ -1,0 +1,11 @@
+
+   PASS  Tests\Feature\AuditRegressionTest
+  ✓ post page and api remove unsafe html but keep formatting                                                     0.45s  
+  ✓ newsletter uses the configured email and excludes drafts                                                     0.03s  
+  ✓ author avatar is shown on home and category pages                                                            0.04s  
+  ✓ category api does not fetch unused posts                                                                     0.02s  
+  ✓ tag list counts posts without loading the post models                                                        0.03s  
+
+  Tests:    5 passed (18 assertions)
+  Duration: 0.77s
+

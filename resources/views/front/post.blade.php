@@ -35,7 +35,7 @@
 
                 {{-- Content --}}
                 <div class="prose max-w-none">
-                    {!! $post->content !!}
+                    {!! app(\App\Support\SafeHtml::class)->sanitize($post->content) !!}
                 </div>
 
             </div>

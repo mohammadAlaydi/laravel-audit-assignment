@@ -16,8 +16,8 @@ class PostResource extends JsonResource
             'image' => $this->image,
             'slug' => $this->slug,
             'created_at' => $this->created_at,
-            $this->mergeWhen($routeShowPost, [
-                'content' => $this->content,
+            $this->mergeWhen($routeShowPost, fn () => [
+                'content' => app(\App\Support\SafeHtml::class)->sanitize($this->content),
                 'comments' => CommentResource::collection($this->whenLoaded('comments')),
             ]),
             'user' => UserResource::make($this->whenLoaded('user')),

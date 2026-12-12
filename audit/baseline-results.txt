@@ -1,0 +1,6 @@
+xss_status=200 raw_script_in_response=yes
+newsletter_job_error=TypeError: App\Mail\NewsLetter::__construct(): Argument #2 ($website_email) must be of type string, null given, called in C:\Users\moham\Desktop\university\Assignments\Web3 Assignment 4 Audit\project\app\Jobs\NewsLetterWeekly.php on line 44
+draft_in_newsletter_query=yes
+avatar_in_database=audit/avatar-test.png avatar_in_home_query=NULL
+category_api_queries=2 unused_posts_hydrated=11
+tag_list_tags=10 post_models_hydrated=2

@@ -4,18 +4,52 @@ i used Codex to help with the Laravel project audit and the assignment report
 
 ## Prompt
 
-“lets solve the next assignment in the moodle use the skills human writing and other skills to write the ai usage”
+“these are the requirments of this assignment i want you to search for a larvel project from github  بحيث يحتوي على:
 
-later i asked: “ok lets do the next assignment now”
+Database & Eloquent Relationships.
+
+Authentication & Authorization.
+
+CRUD Operations.
+
+عدة Models وControllers.
+
+واجهات استخدام قابلة للتشغيل. find it and install it and install and use Skill Category
+
+المطلوب فحصه
+
+Security Audit
+
+SQL Injection, XSS, CSRF, Authorization, Mass Assignment
+
+Performance Audit
+
+Response Time, Caching, Resource Consumption
+
+Database Optimization
+
+N+1 Queries, Indexing, Eloquent Queries
+
+Code Review & Architecture
+
+Clean Code, SOLID, Laravel Best Practices
+
+Testing & Quality Assurance
+
+Functional Testing, Edge Cases, Error Handling do that and tell me when u finish and give me a report of what u have found if there is any decicions to make tell me i will choose ”
+
+later i asked: “good proceed with next requirments and show me the before and after tests ”
 
 ## How AI was used
 
-the existing project folder already had an initial audit, local code changes and test results when this session started work on assignment 4. Codex read those files and the Moodle instructions, checked the code changes against the recorded findings, and helped prepare the report and this note
+Codex helped find and set up the Blog CMS project and used five skills to review security performance database queries architecture and testing
 
-the earlier audit files record the use of five installed skills for security, performance, database, architecture and regression checks. they also record local checks before and after the fixes. the original prompts and the individual contributions from that earlier work are not available in this conversation, so i have not listed them as quotes or claimed that i personally made or tested each change
+the first audit found unsafe HTML in posts a newsletter error and a query that included drafts. it also found a missing author avatar and two places that loaded extra post data
+
+after that Codex helped fix the issues and prepared the audit report with the findings and results
 
 ## What was checked
 
-the saved results show the original test suite and the later regression checks. the audit report links the issues to the code and records the before and after results. the checks used local data and fake mail according to those records
+the saved test results show 50 tests passed before the changes and 55 tests passed after the changes. the local newsletter check used fake mail and did not send real emails
 
-the report is an AI-assisted draft. i need to review the findings, the changes and the recorded results myself before submitting it
+the category API check went from 2 queries to 1 query. the unsafe script appeared in the original post response but did not appear in the response after the fix. the full details are in the audit report
